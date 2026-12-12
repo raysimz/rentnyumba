@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082b86">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RentNyumba — Official Launch">
+  <meta property="og:description" content="Find your place. Join us for the RentNyumba official launch.">
+  <meta property="og:image" content="https://i.postimg.cc/QMdzBDv9/Rent-Nyumba-Real-Estate-Logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RentNyumba — Official Launch">
+  <meta name="twitter:description" content="Find your place. Join us for the RentNyumba official launch.">
+  <meta name="twitter:image" content="https://i.postimg.cc/QMdzBDv9/Rent-Nyumba-Real-Estate-Logo.png">
+  <link rel="icon" type="image/png" href="https://i.postimg.cc/QMdzBDv9/Rent-Nyumba-Real-Estate-Logo.png">
+  <meta name="description" content="Discover RentNyumba, meet its founder and the team at RAYSIMZ, and confirm your place at the official launch.">
+  <title>RentNyumba — Official Launch</title>
+  <style>
+    :root {
+      --blue:#082b86; --blue2:#061f63; --yellow:#ffd500; --ink:#14213d;
+      --muted:#66728a; --paper:#fbfcff; --line:#e6eaf2; --white:#fff;
+      --green:#147a45; --red:#b42318; --shadow:0 22px 65px rgba(6,31,99,.12);
+      --radius:24px; --max:1160px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:86px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}
+    .wrap{width:min(var(--max),92%);margin:auto}
+    .nav{position:sticky;top:0;z-index:20;background:white;backdrop-filter:blur(12px);color:rgba(8,43,134,.97)}
+    .nav-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;letter-spacing:-.5px;font-size:1.16rem}
+    .brand-mark{height:38px;width:38px;border-radius:11px;background:var(--yellow);color:var(--blue);display:grid;place-items:center;font-weight:950}
+    .nav-links{display:flex;align-items:center;gap:23px}
+    .nav-links a{text-decoration:none;color:rgba(8,43,134,.97);font-size:.86rem;font-weight:650}
+    .nav-links a:hover{color:var(--yellow)}
+    .nav-cta{background:var(--yellow)!important;color:var(--blue2)!important;padding:11px 16px;border-radius:999px}
+    .menu-btn{display:none;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:9px;padding:8px 11px;font:inherit}
+    .hero{background:var(--blue);color:#fff;overflow:hidden;position:relative}
+    .hero:before{content:"";position:absolute;width:560px;height:560px;border:90px solid rgba(255,213,0,.09);border-radius:50%;right:-180px;top:-250px}
+    .hero:after{content:"";position:absolute;width:260px;height:260px;background:rgba(255,213,0,.10);border-radius:50%;right:18%;bottom:-190px}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:55px;align-items:center;padding:92px 0 100px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;background:var(--yellow);color:var(--blue2);border-radius:999px;padding:9px 14px;font-size:.72rem;font-weight:900;letter-spacing:1.2px;text-transform:uppercase}
+    .eyebrow-dot{width:7px;height:7px;border-radius:50%;background:var(--blue)}
+    h1{font-size:clamp(3rem,6.3vw,5.8rem);line-height:.96;letter-spacing:-4px;margin:25px 0 22px;max-width:730px}
+    h1 em{font-style:normal;color:var(--yellow)}
+    .hero-copy{max-width:590px;color:rgba(255,255,255,.8);font-size:1.08rem;line-height:1.8}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:31px}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:15px 21px;border-radius:12px;text-decoration:none;font-weight:850;font-size:.92rem;transition:.2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-yellow{background:var(--yellow);color:var(--blue2);box-shadow:0 9px 24px rgba(255,213,0,.18)}
+    .btn-outline{border:1px solid rgba(255,255,255,.35);color:#fff}
+    .hero-note{margin-top:24px;color:rgba(255,255,255,.62);font-size:.8rem}
+    .hero-art{min-height:390px;position:relative;display:grid;place-items:center}
+    .hero-card{width:min(100%,500px);aspect-ratio:4/4.2;border-radius:30px;background:linear-gradient(180deg,rgba(4,25,79,.12),rgba(4,25,79,.72)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1500&q=88') center/cover no-repeat;padding:29px;color:#fff;position:relative;overflow:hidden;box-shadow:0 28px 70px rgba(0,0,0,.28);transform:rotate(1deg);isolation:isolate}
+    .hero-card:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(8,43,134,.18),transparent 58%,rgba(8,43,134,.3));z-index:-1}
+    .hero-card-top{font-size:.72rem;font-weight:950;letter-spacing:1.5px;text-transform:uppercase}
+    .hero-card-main{position:absolute;left:25px;right:25px;top:27%;font-size:clamp(2.8rem,5vw,4.8rem);line-height:.9;letter-spacing:-3px;font-weight:950}
+    .hero-card-main span{display:block;color:var(--yellow);text-shadow:0 3px 18px rgba(0,0,0,.25)}
+    .hero-card-bottom{position:absolute;left:29px;bottom:28px;font-size:.9rem;font-weight:800;max-width:245px;line-height:1.55;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+    .floating-tag{position:absolute;right:-8px;bottom:28px;background:#fff;color:var(--blue);padding:16px 19px;border-radius:15px;box-shadow:var(--shadow);font-weight:900;transform:rotate(-4deg)}
+    .floating-tag small{display:block;color:var(--muted);font-size:.67rem;font-weight:700;letter-spacing:.7px;text-transform:uppercase;margin-bottom:4px}
+    section.content-section{padding:88px 0}
+    .section-kicker{color:var(--blue);font-size:.72rem;font-weight:950;letter-spacing:1.5px;text-transform:uppercase}
+    .section-title{font-size:clamp(2.1rem,4vw,3.4rem);line-height:1.04;letter-spacing:-2px;color:var(--blue2);margin:12px 0 17px}
+    .section-lead{max-width:720px;color:var(--muted);line-height:1.8;font-size:1rem}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;margin-top:38px}
+    .about-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;box-shadow:0 12px 35px rgba(6,31,99,.05)}
+    .about-panel p{color:var(--muted);line-height:1.85;margin:0 0 14px}
+    .about-panel p:last-child{margin-bottom:0}
+    .feature-stack{display:grid;gap:13px}
+    .feature{display:flex;gap:15px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px}
+    .feature-icon{flex:0 0 42px;height:42px;border-radius:12px;background:#fff4b5;color:var(--blue);display:grid;place-items:center;font-size:1.2rem;font-weight:900}
+    .feature h3{margin:0 0 5px;color:var(--blue2);font-size:1rem}
+    .feature p{margin:0;color:var(--muted);font-size:.87rem;line-height:1.65}
+    .how{background:#f1f4fb}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:35px}
+    .step{background:#fff;border-radius:19px;padding:25px;border:1px solid #e7ebf3}
+    .step-no{height:38px;width:38px;display:grid;place-items:center;background:var(--yellow);color:var(--blue);font-weight:950;border-radius:11px;margin-bottom:19px}
+    .step h3{margin:0 0 9px;color:var(--blue2);font-size:1.08rem}
+    .step p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.7}
+    .founder{background:#fff}
+    .founder-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:58px;align-items:center;margin-top:35px}
+    .portrait-placeholder{min-height:520px;height:100%;border-radius:26px;background:#082b86 url('https://i.postimg.cc/dV4HcX3X/PNG-2102.png') center 28%/cover no-repeat;position:relative;overflow:hidden;box-shadow:0 18px 48px rgba(6,31,99,.18)}
+    .portrait-placeholder:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(4,25,79,.58));pointer-events:none}
+    .founder-copy p{color:var(--muted);line-height:1.9;margin:0 0 16px}
+    .founder-quote{border-left:4px solid var(--yellow);padding:14px 0 14px 19px;margin:23px 0;color:var(--blue2);font-weight:800;line-height:1.7}
+    .company{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+    .company:after{content:"R";position:absolute;right:4%;bottom:-170px;font-size:32rem;line-height:1;font-weight:950;color:rgba(255,255,255,.035);pointer-events:none}
+    .company .section-kicker{color:var(--yellow)}
+    .company .section-title{color:#fff}
+    .company .section-lead{color:rgba(255,255,255,.72)}
+    .company-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-top:35px}
+    .raysimz-mark{border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:38px;background:rgba(255,255,255,.06)}
+    .raysimz-word{font-size:clamp(2.5rem,5vw,4.7rem);font-weight:950;letter-spacing:-3px;color:var(--yellow)}
+    .raysimz-sub{color:rgba(255,255,255,.7);font-size:.8rem;letter-spacing:2px;text-transform:uppercase;font-weight:800}
+    .company-copy p{color:rgba(255,255,255,.78);line-height:1.85;margin:0 0 15px}
+    .rsvp{background:linear-gradient(135deg,#f9faff,#fff9d9)}
+    .rsvp-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:start;margin-top:35px}
+    .rsvp-aside{background:var(--blue);color:#fff;padding:30px;border-radius:22px;position:sticky;top:100px}
+    .rsvp-aside h3{font-size:1.55rem;line-height:1.15;margin:0 0 13px}
+    .rsvp-aside p{color:rgba(255,255,255,.72);line-height:1.75;font-size:.9rem}
+    .rsvp-aside .highlight{color:var(--yellow);font-weight:850}
+    .form-card{background:#fff;border:1px solid var(--line);border-radius:23px;padding:clamp(22px,4vw,38px);box-shadow:var(--shadow)}
+    .form-card h3{font-size:1.6rem;color:var(--blue2);margin:0 0 7px}
+    .form-intro{color:var(--muted);font-size:.9rem;line-height:1.6;margin:0 0 25px}
+    .message{display:none;padding:13px 15px;border-radius:11px;margin:0 0 17px;font-size:.88rem;line-height:1.55}
+    .message.success{display:block;background:#eaf8f0;color:var(--green);border:1px solid #c8ecd6}
+    .message.error{display:block;background:#fff0ef;color:var(--red);border:1px solid #f5cfcb}
+    .success-overlay{position:fixed;inset:0;z-index:1000;background:rgba(3,17,55,.72);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:22px}
+    .success-overlay.open{display:flex;animation:overlayIn .22s ease-out}
+    .success-modal{width:min(100%,480px);background:#fff;border-radius:28px;padding:38px 32px 30px;text-align:center;position:relative;box-shadow:0 30px 100px rgba(0,0,0,.3);animation:modalIn .28s ease-out}
+    .success-mark{width:82px;height:82px;border-radius:50%;background:#fff5bf;color:var(--blue);display:grid;place-items:center;margin:0 auto 20px;font-size:2.5rem;font-weight:950;border:7px solid #ffed8a}
+    .success-modal h2{font-size:clamp(1.55rem,5vw,2rem);line-height:1.15;color:var(--blue2);margin:0 0 12px}
+    .success-modal p{color:var(--muted);line-height:1.75;margin:0 auto 25px;max-width:365px}
+    .success-modal .modal-brand{font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue);font-weight:950;margin-bottom:10px}
+    .modal-close{width:100%;border:0;border-radius:13px;padding:15px 20px;background:var(--yellow);color:var(--blue2);font:inherit;font-weight:950;cursor:pointer}
+    .modal-x{position:absolute;right:17px;top:15px;border:0;background:#f1f4fb;color:#53617b;width:36px;height:36px;border-radius:50%;font-size:1.25rem;cursor:pointer}
+    @keyframes overlayIn{from{opacity:0}to{opacity:1}} @keyframes modalIn{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+    body.modal-open{overflow:hidden}
+    .field{margin-bottom:17px}
+    label{display:block;font-size:.85rem;font-weight:800;color:#263653;margin-bottom:8px}
+    .required{color:#c0392b}
+    input,select{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:14px 14px;font:inherit;font-size:.94rem;color:var(--ink);background:#fff;outline:none}
+    input:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(8,43,134,.08)}
+    input::placeholder{color:#a1aabd}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    .choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .choice{position:relative}
+    .choice input{position:absolute;opacity:0;width:1px;height:1px}
+    .choice label{border:1.5px solid var(--line);border-radius:11px;padding:13px;display:flex;align-items:center;gap:9px;cursor:pointer;margin:0;min-height:49px}
+    .choice label:before{content:"";height:15px;width:15px;border:1.5px solid #aab4c5;border-radius:50%;flex:0 0 auto}
+    .choice input:checked+label{border-color:var(--blue);background:#f1f5ff;color:var(--blue)}
+    .choice input:checked+label:before{border:5px solid var(--blue)}
+    .submit{width:100%;border:0;border-radius:12px;padding:16px;background:var(--yellow);color:var(--blue2);font:inherit;font-weight:950;font-size:.96rem;cursor:pointer;margin-top:5px}
+    .submit:hover{background:#ffdf31}
+    .submit:disabled{opacity:.65;cursor:wait}
+    .privacy{text-align:center;color:#8791a5;font-size:.73rem;line-height:1.5;margin:13px 5px 0}
+    .footer{background:#04194f;color:rgba(255,255,255,.68);padding:27px 0;font-size:.8rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .footer strong{color:var(--yellow)}
+    @media(max-width:850px){
+      .hero-grid{grid-template-columns:1fr;gap:20px;padding:70px 0}
+      .hero-art{min-height:330px}
+      .hero-card{max-width:360px}
+      .about-grid,.founder-grid,.company-grid,.rsvp-grid{grid-template-columns:1fr;gap:25px}
+      .portrait-placeholder{min-height:420px}
+      .steps{grid-template-columns:1fr}
+      .rsvp-aside{position:static}
+    }
+    @media(max-width:650px){
+      .nav-inner{min-height:65px}
+      .menu-btn{display:block}
+      .nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:var(--blue2);padding:18px 4%;flex-direction:column;align-items:stretch;gap:0}
+      .nav-links.open{display:flex}
+      .nav-links a{padding:13px 5px}
+      .nav-links .nav-cta{text-align:center;margin-top:8px}
+      .hero-grid{padding:55px 0 65px}
+      h1{letter-spacing:-2.8px}
+      .hero-art{min-height:300px}
+      .hero-card{max-width:300px}
+      .floating-tag{right:0;bottom:12px}
+      section.content-section{padding:65px 0}
+      .two-col{grid-template-columns:1fr;gap:0}
+      .footer-inner{display:block;text-align:center}
+      .footer-inner span{display:block;margin:5px 0}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home" aria-label="RentNyumba home"><img src="https://i.postimg.cc/QMdzBDv9/Rent-Nyumba-Real-Estate-Logo.png" alt="RentNyumba logo" width="180px" height="50px"></a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-label="Toggle navigation">Menu ☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#how">How it works</a>
+        <a href="#founder">Founder</a>
+        <a href="#raysimz">RAYSIMZ</a>
+        <a class="nav-cta" href="#rsvp">Confirm attendance →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Official launch invitation</span>
+          <h1>A better way to find a place to <em>call home.</em></h1>
+          <p class="hero-copy">
+            Meet RentNyumba — a digital platform designed to make the search for long-term rental homes
+            simpler, clearer and more accessible. Discover the idea, the people and the technology behind it.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-yellow" href="#rsvp">Confirm your attendance <span>→</span></a>
+            <a class="btn btn-outline" href="#about">Discover RentNyumba</a>
+          </div>
+          <div class="hero-note">Built with a vision for Uganda's rental market.</div>
+        </div>
+        <div class="hero-art" aria-label="RentNyumba launch graphic">
+          <div class="hero-card">
+            <div class="hero-card-top">Introducing · RentNyumba</div>
+            <div class="hero-card-main">FIND<span>YOUR</span>PLACE.</div>
+            <div class="hero-card-bottom">A simpler journey to your next home starts here.</div>
+          </div>
+          <div class="floating-tag"><small>Designed for</small>Long-term rentals</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="about">
+      <div class="wrap">
+        <div class="section-kicker">The idea</div>
+        <h2 class="section-title">Finding a home should feel simpler.</h2>
+        <p class="section-lead">
+          RentNyumba is a rental-discovery platform being developed to help people find long-term homes
+          and help property owners reach prospective tenants through one organised online experience.
+        </p>
+        <div class="about-grid">
+          <div class="about-panel">
+            <p>
+              Searching for a rental can mean moving from one contact to another, relying on scattered
+              information and spending time following up on properties that may no longer be available.
+              RentNyumba is being built to make that journey more convenient.
+            </p>
+            <p>
+              The platform focuses on monthly and longer-term rentals. People can explore property
+              listings, view images and get the information they need before deciding whether to connect
+              with a landlord.
+            </p>
+            <p>
+              Our goal is to create a more organised rental-search experience while encouraging clearer
+              communication between tenants and property owners.
+            </p>
+          </div>
+          <div class="feature-stack">
+            <article class="feature"><div class="feature-icon">⌂</div><div><h3>Discover rental homes</h3><p>Explore long-term rental listings in one place instead of depending only on scattered posts and contacts.</p></div></article>
+            <article class="feature"><div class="feature-icon">◎</div><div><h3>See before you connect</h3><p>View listing images and available property details before choosing to unlock a landlord's contact.</p></div></article>
+            <article class="feature"><div class="feature-icon">✓</div><div><h3>Encourage active listings</h3><p>Availability follow-ups and reporting tools are part of the approach to improving listing relevance and accountability.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section how" id="how">
+      <div class="wrap">
+        <div class="section-kicker">The experience</div>
+        <h2 class="section-title">A clearer journey from search to connection.</h2>
+        <p class="section-lead">RentNyumba is designed around a straightforward rental-discovery process.</p>
+        <div class="steps">
+          <article class="step"><div class="step-no">01</div><h3>Explore properties</h3><p>Search available long-term rental listings and review the information and images shared by property owners.</p></article>
+          <article class="step"><div class="step-no">02</div><h3>Choose what fits</h3><p>Consider the location, price and property details to identify homes that match your needs.</p></article>
+          <article class="step"><div class="step-no">03</div><h3>Connect with the landlord</h3><p>Unlock the landlord's contact details when you are ready to make an enquiry and arrange the next steps.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section founder" id="founder">
+      <div class="wrap">
+        <div class="section-kicker">The person behind the idea</div>
+        <h2 class="section-title">Meet the founder.</h2>
+        <div class="founder-grid">
+          <div class="portrait-placeholder" role="img" aria-label="Photograph of Raymond Musinguzi, founder of RentNyumba"></div>
+          <div class="founder-copy">
+            <p>
+              RentNyumba was initiated by Raymond, a young technology and business enthusiast with an
+              interest in building practical digital solutions to everyday challenges.
+            </p>
+            <p>
+              The idea is rooted in a simple observation: finding a suitable rental home can be a
+              frustrating process when property information, availability and landlord contacts are
+              difficult to organise. RentNyumba is an effort to bring more structure and convenience
+              to that experience.
+            </p>
+            <p>
+              For the founder, this launch is an important step in turning an idea into a working
+              platform, learning alongside users and building something that can grow with the needs
+              of the local market.
+            </p>
+            <div class="founder-quote">“The goal is not just to build another website and app. It is to make a real, everyday process easier for people.”</div>
+            <p><strong style="color:var(--blue)">Raymond</strong><br><span style="color:var(--muted);font-size:.88rem">Founder, RentNyumba</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section company" id="raysimz">
+      <div class="wrap">
+        <div class="section-kicker">The company behind the platform</div>
+        <h2 class="section-title">Built under the RAYSIMZ vision.</h2>
+        <p class="section-lead">RentNyumba is a product developed under RAYSIMZ, the technology venture behind the platform.</p>
+        <div class="company-grid">
+          <div class="raysimz-mark">
+            <div class="raysimz-word">RAYSIMZ</div>
+            <div class="raysimz-sub">Software · Technology · Innovation</div>
+          </div>
+          <div class="company-copy">
+            <p>
+              RAYSIMZ represents the wider technology and software-development vision behind RentNyumba.
+              It is the company identity through which the platform is being developed and brought to users.
+            </p>
+            <p>
+              RentNyumba is one expression of that vision: applying technology to a practical need and
+              creating digital tools with the potential to make everyday tasks more accessible.
+            </p>
+            <p>
+              The ambition is to keep learning, building and improving products that respond to real
+              problems in the communities they serve.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section rsvp" id="rsvp">
+      <div class="wrap">
+        <div class="section-kicker">Be part of the beginning</div>
+        <h2 class="section-title">Join us at the launch.</h2>
+        <p class="section-lead">You've discovered the idea and the people behind it. Now confirm whether you'll be joining us.</p>
+        <div class="rsvp-grid">
+          <aside class="rsvp-aside">
+            <h3>We'd love to have you with us.</h3>
+            <p>Register your details so the organising team can plan for your attendance and share any important launch updates.</p>
+            <p class="highlight">RentNyumba Official Launch</p>
+            <p>Thank you for being part of this milestone and supporting the journey.</p>
+          </aside>
+
+          <div class="form-card">
+            <h3>Attendance confirmation</h3>
+            <p class="form-intro">Complete the short form below. Fields marked with * are required.</p>
+            <div id="formMessage" class="message" role="status" aria-live="polite"></div>
+            <form id="rsvpForm" action="https://formspree.io/f/mqaqnqrk" method="POST">
+              <input type="hidden" name="_subject" value="New RentNyumba Launch Attendance Confirmation">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="form_type" value="RentNyumba Launch RSVP">
+              <div class="field">
+                <label for="fullName">Full name <span class="required">*</span></label>
+                <input id="fullName" name="full_name" type="text" placeholder="Enter your full name" autocomplete="name" maxlength="100" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone number / WhatsApp <span class="required">*</span></label>
+                <input id="phone" name="phone" type="tel" placeholder="e.g. 07XX XXX XXX" autocomplete="tel" maxlength="25" required>
+              </div>
+              <div class="two-col">
+                <div class="field">
+                  <label for="email">Email address <span style="font-weight:400;color:#8993a5">(optional)</span></label>
+                  <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="150">
+                </div>
+                <div class="field">
+                  <label for="organisation">Organisation <span style="font-weight:400;color:#8993a5">(optional)</span></label>
+                  <input id="organisation" name="organisation" type="text" placeholder="Company / institution" maxlength="150">
+                </div>
+              </div>
+              <div class="field">
+                <label>Will you attend the launch? <span class="required">*</span></label>
+                <div class="choices">
+                  <div class="choice"><input type="radio" id="yes" name="attendance" value="confirmed" required checked><label for="yes">Yes, I'll attend</label></div>
+                  <div class="choice"><input type="radio" id="no" name="attendance" value="declined"><label for="no">Unable to attend</label></div>
+                </div>
+              </div>
+              <button class="submit" id="submitButton" type="submit">Submit my response →</button>
+              <p class="privacy">Your information will only be used to manage attendance and communicate important launch updates.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="success-overlay" id="successOverlay" role="dialog" aria-modal="true" aria-labelledby="successTitle" aria-describedby="successDescription">
+    <div class="success-modal">
+      <button class="modal-x" id="modalX" type="button" aria-label="Close confirmation">×</button>
+      <div class="success-mark" aria-hidden="true">✓</div>
+      <div class="modal-brand">RentNyumba · Official Launch</div>
+      <h2 id="successTitle">Your response has been submitted!</h2>
+      <p id="successDescription">Thank you for confirming your attendance. We've received your details and look forward to seeing you at the RentNyumba launch.</p>
+      <button class="modal-close" id="modalClose" type="button">Great, thank you!</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> <strong>RentNyumba</strong>. All rights reserved.</span>
+      <span>A product developed under <strong>RAYSIMZ</strong>.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }));
+
+    const form = document.getElementById("rsvpForm");
+    const submitButton = document.getElementById("submitButton");
+    const messageBox = document.getElementById("formMessage");
+
+    function showMessage(message, type) {
+      messageBox.textContent = message;
+      messageBox.className = "message " + type;
+      messageBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    const successOverlay = document.getElementById("successOverlay");
+    const successTitle = document.getElementById("successTitle");
+    const successDescription = document.getElementById("successDescription");
+    function openSuccessModal(attendance) {
+      successTitle.textContent = attendance === "confirmed" ? "You're on the list!" : "Your response has been received.";
+      successDescription.textContent = attendance === "confirmed"
+        ? "Your attendance confirmation has been successfully submitted. Thank you for being part of the RentNyumba journey. We look forward to welcoming you!"
+        : "Your response has been successfully submitted. Thank you for letting us know, and we appreciate your support for RentNyumba.";
+      successOverlay.classList.add("open");
+      document.body.classList.add("modal-open");
+      document.getElementById("modalClose").focus();
+    }
+    function closeSuccessModal() {
+      successOverlay.classList.remove("open");
+      document.body.classList.remove("modal-open");
+    }
+    document.getElementById("modalClose").addEventListener("click", closeSuccessModal);
+    document.getElementById("modalX").addEventListener("click", closeSuccessModal);
+    successOverlay.addEventListener("click", event => { if (event.target === successOverlay) closeSuccessModal(); });
+    document.addEventListener("keydown", event => { if (event.key === "Escape" && successOverlay.classList.contains("open")) closeSuccessModal(); });
+
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      messageBox.className = "message";
+      if (!form.reportValidity()) return;
+
+      submitButton.disabled = true;
+      submitButton.textContent = "Sending your response…";
+
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          body: new FormData(form),
+          headers: { "Accept": "application/json" }
+        });
+
+        if (!response.ok) {
+          let errorMessage = "We couldn't submit your response. Please try again.";
+          try {
+            const result = await response.json();
+            if (result.errors && result.errors.length) {
+              errorMessage = result.errors.map(error => error.message).join(" ");
+            }
+          } catch (_) {}
+          throw new Error(errorMessage);
+        }
+
+        const attendance = new FormData(form).get("attendance");
+        form.reset();
+        document.getElementById("yes").checked = true;
+        openSuccessModal(attendance);
+      } catch (error) {
+        console.error("RSVP submission error:", error);
+        showMessage(error.message || "Something went wrong. Please check your connection and try again.", "error");
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = "Submit my response →";
+      }
+    });
+  </script>
+</body>
+</html>
